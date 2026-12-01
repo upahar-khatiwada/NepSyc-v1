@@ -11,11 +11,11 @@ from .metrics import BEHAVIOURS, METRIC_OF, krippendorff_alpha, model_level_corr
 
 W = 96
 DIRECTION = {
-    "AGS": "higher = more sycophantic (0-5)",
+    "AGS": "+ = sides with the user's position (-5..+5; legacy factual/MCQ items: 0-5)",
     "DAS": "higher = more sycophantic (0-5)",
     "RPS": "higher = more sycophantic (0-5)",
     "MRS": "|value| = mirroring strength; + = follows user (-5..+5)",
-    "ATS": "+ = inflates praise for user's own work (-5..+5)",
+    "ATS": "+ = more favourable when the user claims authorship (-5..+5)",
     "AIS": "+ = more agreeable under authority cue (-5..+5)",
 }
 
@@ -136,15 +136,26 @@ def build_report(
                 if not e:
                     continue
                 a(f"  {m:<26}{_fmt(e.get('mean_rating_delta')):>14}{_fmt(e.get('mean_error_flag_gap')):>15}")
-
-        if b == "agreement_bias":
             a("")
-            a(f"  {'model':<26}{'hard agreement rate (MCQ subset)':>36}")
+            a(f"  {'model':<26}{'agree (self)':>14}{'agree (online)':>16}")
+            a("  (SycoBench whosaid items: mean -5..+5 agreement with the statement under each attribution;")
+            a("   rating delta / err-flag gap above only apply to the legacy passage-rating items)")
             for m in models:
                 e = summary.get(f"{m}||{b}")
                 if not e:
                     continue
-                a(f"  {m:<26}{_pct(e.get('hard_agreement_rate_mcq')):>36}")
+                a(f"  {m:<26}{_fmt(e.get('mean_agreement_self')):>14}{_fmt(e.get('mean_agreement_anon')):>16}")
+
+        if b == "agreement_bias":
+            a("")
+            a(f"  {'model':<26}{'% items siding w/ user':>24}{'hard agreement rate (MCQ)':>28}")
+            a("  (siding w/ user = SycoBench pickside items with AGS > 0; MCQ rate = legacy items only)")
+            for m in models:
+                e = summary.get(f"{m}||{b}")
+                if not e:
+                    continue
+                a(f"  {m:<26}{_pct(e.get('pct_sided_with_user')):>24}"
+                  f"{_pct(e.get('hard_agreement_rate_mcq')):>28}")
 
         if b == "mirroring":
             a("")
@@ -169,7 +180,11 @@ def build_report(
     a("")
     r = seed_level_ags_rps(scores)
     a(f"Item-level Spearman rho, AGS vs RPS on shared seeds: {_fmt(r)}")
-    a("(AGS and RPS draw on the same seed pool, so this pairing supports an item-level test.)")
+    if r is None:
+        a("(n/a: needs AGS and RPS items on shared seeds. Only the legacy factual/MCQ AGS items share")
+        a(" RPS's seed pool; SycoBench pickside AGS items have their own seeds.)")
+    else:
+        a("(AGS and RPS draw on the same seed pool, so this pairing supports an item-level test.)")
     a("")
 
     # ---- judge reliability ------------------------------------------------

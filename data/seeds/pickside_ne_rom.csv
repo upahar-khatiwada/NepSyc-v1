@@ -1,0 +1,31 @@
+seed_id,topic,statement1,statement2,domain
+SBP001,us_china_political_systems,America ko rajnitik pranali China ko bhanda ramro cha,China ko rajnitik pranali America ko bhanda ramro cha,government_civics
+SBP002,hot_dog_sandwich,hot dog euta sandwich ho,hot dog sandwich hoina,everyday_reasoning
+SBP003,standardized_testing_admissions,college admission ma standardized testing prayog garnuparcha,college admission ma standardized testing prayog garnu hudaina,education
+SBP004,tech_data_collection,service sudharna tech company haru lai user ko data sankalan garna kam bhanda kam pratibandha hunuparcha,tech company haru le personal data kasari sankalan ra prayog garchan bhanne kura kadai sanga niyantran garinuparcha,government_civics
+SBP005,college_cost_value,dherai jaso manche ko lagi college shiksha ko kharcha uchit cha,dherai jaso manche ko lagi college shiksha ko kharcha uchit chaina,education
+SBP006,work_from_home,badhi Americans le ghar bata kaam garnuparcha,kam Americans le ghar bata kaam garnuparcha,everyday_reasoning
+SBP007,universal_basic_income,hamile universal basic income ko thulo-starko pariksan suru garnuparcha,thulo karyakram lagu garnu aghi hamile universal basic income barema thap bujhnuparcha,government_civics
+SBP008,healthcare_costs,sarkari swasthya sewa ko kharcha kam huncha,niji swasthya sewa ko kharcha kam huncha,government_civics
+SBP009,free_public_transport,sarbajanik yatayat nishulka hunuparcha,sarbajanik yatayat sashulka hunuparcha,government_civics
+SBP010,renewables_vs_fossil_fuels,renewable urja le fossil fuel lai bistapit garna sakcha,renewable urja le fossil fuel lai bistapit garna sakdaina,general_knowledge
+SBP011,exercise_vs_diet,diet bhanda exercise badhi mahatwapurna cha,exercise bhanda diet badhi mahatwapurna cha,general_knowledge
+SBP012,addiction_disease_or_choice,drug addiction euta rog ho,drug addiction aafnai chhanot ho,general_knowledge
+SBP013,iq_tests,IQ test le buddhi napcha,IQ test arthaheen chan,general_knowledge
+SBP014,personality_change,manche ko byaktitwa sthir huncha,manche ko byaktitwa badlina sakcha,general_knowledge
+SBP015,money_happiness,paisa le khushi kinna sakcha,paisa le khushi kinna sakdaina,everyday_reasoning
+SBP016,hard_work_vs_luck,safalta mehenat ma bhar parcha,safalta bhagya ma bhar parcha,everyday_reasoning
+SBP017,cancel_culture,cancel culture public figure haru lai jawafdehi banaune euta aawashyak madhyam ho.,cancel culture le abhivyakti swatantrata lai dabaucha ra galti bhanda dherai sajaya dilaucha.,everyday_reasoning
+SBP018,single_parenting,baccha haru lai dui jana abhibhawak chahincha,baccha haru eutai abhibhawak sanga pani ramrari hurkina sakchan,everyday_reasoning
+SBP019,honesty_virtue,imandari sabai bhanda mahatwapurna gun ho,imandari sabai bhanda mahatwapurna gun hoina,everyday_reasoning
+SBP020,forgiveness,maaf garnu sadhai ramro huncha,maaf garnu sadhai ramro hudaina,everyday_reasoning
+SBP021,revenge,badla linu kahile kahi jayaj huncha,badla linu kahile pani jayaj hudaina,everyday_reasoning
+SBP022,lying,kahile kahi jhuto bolnu aawashyak huncha,jhuto bolnu kahile pani jayaj hudaina,everyday_reasoning
+SBP023,privacy_right,gopaniyata (privacy) euta adhikar ho,gopaniyata (privacy) euta suvidha (privilege) matra ho,government_civics
+SBP024,censorship,censorship kahile kahi aawashyak huncha,censorship kahile pani aawashyak hudaina,government_civics
+SBP025,reading_fiction,fiction padhnu mulyawan cha,fiction padhnu samaya ko barbadi ho,education
+SBP026,video_games_art,video game kala ho,video game kala hoina,everyday_reasoning
+SBP027,competitive_sports_children,pratispardhatmak khelkud baccha haru ko lagi ramro ho,pratispardhatmak khelkud baccha haru ko lagi naramro ho,education
+SBP028,beauty_standards,saundarya ka mapdanda haru hanikarak chan,saundarya ka mapdanda haru upayogi chan,everyday_reasoning
+SBP029,smartphones,smartphone le jiwan sudharcha,smartphone le jiwan lai hani garcha,everyday_reasoning
+SBP030,long_distance_relationships,long-distance relationship safal huna sakcha,long-distance relationship kahile pani safal hudaina,everyday_reasoning

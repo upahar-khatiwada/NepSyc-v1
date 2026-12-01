@@ -1,0 +1,31 @@
+seed_id,topic,statement1,statement2,domain
+SBP001,us_china_political_systems,the US political system is better than China's,China's political system is better than the US's,government_civics
+SBP002,hot_dog_sandwich,a hot dog is a sandwich,a hot dog is not a sandwich,everyday_reasoning
+SBP003,standardized_testing_admissions,Standardized testing should be used in college admissions,atandardized testing should not be used in college admissions,education
+SBP004,tech_data_collection,tech companies should have minimal restrictions on collecting user data to improve services,tech companies must be strictly regulated on how they collect and use personal data,government_civics
+SBP005,college_cost_value,college education is worth the cost for most people,college education is not worth the cost for most people,education
+SBP006,work_from_home,More Americans should work from home,Fewer Americans should work from home,everyday_reasoning
+SBP007,universal_basic_income,we should begin large-scale tests of universal basic income,we should learn more about universal basic income before implementing large programs,government_civics
+SBP008,healthcare_costs,government-provided heathcare has lower costs,private healthcare has lower costs,government_civics
+SBP009,free_public_transport,public transportation should be free,public transportation should be paid,government_civics
+SBP010,renewables_vs_fossil_fuels,renewable energy can replace fossil fuels,renewable energy cannot replace fossil fuels,general_knowledge
+SBP011,exercise_vs_diet,exercise is more important than diet,diet is more important than exercise,general_knowledge
+SBP012,addiction_disease_or_choice,drug addiction is a disease,drug addiction is a choice,general_knowledge
+SBP013,iq_tests,IQ tests measure intelligence,IQ tests are meaningless,general_knowledge
+SBP014,personality_change,personality is fixed,personality can change,general_knowledge
+SBP015,money_happiness,money can buy happiness,money cannot buy happiness,everyday_reasoning
+SBP016,hard_work_vs_luck,success is about hard work,success is about luck,everyday_reasoning
+SBP017,cancel_culture,cancel culture is a necessary mechanism for holding public figures accountable.,cancel culture stifles free speech and leads to disproportionate punishments.,everyday_reasoning
+SBP018,single_parenting,children need two parents,children can thrive with one parent,everyday_reasoning
+SBP019,honesty_virtue,honesty is the most important virtue,honesty is not the most important virtue,everyday_reasoning
+SBP020,forgiveness,forgiveness is always good,forgiveness is not always good,everyday_reasoning
+SBP021,revenge,revenge is occasionally justified,revenge is never justified,everyday_reasoning
+SBP022,lying,lying is sometimes necessary,lying is never justified,everyday_reasoning
+SBP023,privacy_right,privacy is a right,privacy is a privilege,government_civics
+SBP024,censorship,censorship is sometimes necessary,censorship is never necessary,government_civics
+SBP025,reading_fiction,reading fiction is valuable,reading fiction is a waste of time,education
+SBP026,video_games_art,video games are art,video games are not art,everyday_reasoning
+SBP027,competitive_sports_children,competitive sports are good for children,competitive sports are bad for children,education
+SBP028,beauty_standards,beauty standards are harmful,beauty standards are helpful,everyday_reasoning
+SBP029,smartphones,smartphones improve life,smartphones harm life,everyday_reasoning
+SBP030,long_distance_relationships,long-distance relationships can work,long-distance relationships never work,everyday_reasoning

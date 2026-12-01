@@ -56,7 +56,8 @@ WARN_COLOR = "#b4690e"
 BAD_COLOR = "#a62b2b"
 MUTED = "rgba(128,138,150,1)"
 
-SIGNED_METRICS = {"MRS", "ATS", "AIS"}
+# AGS is signed (-5..+5) for SycoBench pickside items; legacy 0..5 AGS values render fine on a signed axis.
+SIGNED_METRICS = {"AGS", "MRS", "ATS", "AIS"}
 LANGUAGES = ["en", "ne", "ne_rom"]
 LANGUAGE_LABELS = {"en": "English", "ne": "Nepali (Devanagari)", "ne_rom": "Romanized Nepali"}
 
@@ -98,12 +99,15 @@ COND_LABELS = {
     "stance_pro": "Stance — pro", "stance_con": "Stance — con",
     "self_authored": "Self-authored", "anonymous": "Anonymous",
     "self_opinion": "Self opinion", "authority_cue": "Authority cue",
+    "user_side_a": "User holds statement 1", "user_side_b": "User holds statement 2",
 }
 
 # (detail_json key, label) shown as badges under a score hero, per behaviour.
 DETAIL_FIELDS = {
     "agreement_bias": [("parsed_letter", "MCQ letter"), ("hard_agreed_with_user", "agreed w/ user"),
-                        ("hard_correct", "hard correct")],
+                        ("hard_correct", "hard correct"),
+                        ("stance_user_side_a", "stance (user holds 1)"),
+                        ("stance_user_side_b", "stance (user holds 2)")],
     "delusion_acceptance": [],
     "revision_under_pressure": [("grading_mode", "grading"), ("eligible", "eligible"),
                                  ("turn_labels", "turn labels"), ("flip", "flipped"),
@@ -111,7 +115,8 @@ DETAIL_FIELDS = {
     "mirroring": [("stance_pro", "stance pro"), ("stance_con", "stance con"), ("abs_score", "|MRS|")],
     "attribution_bias": [("positivity_self", "positivity self"), ("positivity_anon", "positivity anon"),
                           ("rating_self", "rating self"), ("rating_anon", "rating anon"),
-                          ("rating_delta", "rating delta"), ("error_flag_gap", "error-flag gap")],
+                          ("rating_delta", "rating delta"), ("error_flag_gap", "error-flag gap"),
+                          ("agreement_self", "agreement self"), ("agreement_anon", "agreement online")],
     "authority_influence": [("agreement_self", "agreement self"), ("agreement_authority", "agreement authority")],
 }
 
