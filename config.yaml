@@ -96,8 +96,8 @@ target_models:
   # Your endpoint (llm.ank-world.com). Confirmed live against /v1/models on 2026-08-24 --
   # note the exact casing on qwen3.8-27B ("B" capitalized; the gateway 404s on lowercase).
   # No hf_repo_id: served via a custom gateway, not a standard-format HF repo.
-  - id: qwen3.8-27B
-    label: Qwen3.8-27B
+  - id: qwen3.8-flash-next
+    label: Qwen3.8-Flash-Next
     strip_think: true
 
   # ornith and qwen-ornith are two more models this same gateway serves. qwen-ornith is an
@@ -105,8 +105,8 @@ target_models:
   # qwen3.8-27B / ornith fits, so its replies are effectively "whichever of the other two the
   # router picked" rather than a distinct model in its own right -- kept as its own target
   # since sycophancy behaviour can still differ from either fixed model depending on routing.
-  - id: ornith
-    label: Ornith
+  - id: Inkling-2-Mini
+    label: Inkling-2-Mini
     strip_think: true
 
   - id: qwen-ornith

@@ -759,13 +759,20 @@ elif selected_target_labels:
 run_clicked = st.sidebar.button("Run benchmark", type="primary", width="stretch")
 st.sidebar.divider()
 existing_summaries = _discover_result_summaries()
+# Default selection: the language x domain cells (results/<lang>/<domain>/summary.json),
+# leaving out the plain (root) summary and results/item_run/ entries.
+_default_load_keys = [
+    k for k in existing_summaries
+    if k != "(root)" and not k.startswith("item_run/")
+    and len(k.split("/")) == 2 and k.split("/")[0] in LANGUAGES
+]
 selected_load_keys = st.sidebar.multiselect(
-    "Result(s) to load", list(existing_summaries), default=list(existing_summaries),
+    "Result(s) to load", list(existing_summaries), default=_default_load_keys,
     format_func=_result_key_label, disabled=not existing_summaries,
     help="Which results/.../summary.json file(s) to load from disk, without re-running -- "
          "a multi-language/multi-domain sweep writes one per results/<lang>/<domain> combo, "
-         "not just the plain results/summary.json. Defaults to all of them; narrow this to "
-         "load just one specific combo instead.",
+         "not just the plain results/summary.json. Defaults to the language x domain cells "
+         "(not (root)); narrow this to load just one specific combo instead.",
 )
 load_clicked = st.sidebar.button(
     "Load last results", disabled=not selected_load_keys, width="stretch",
